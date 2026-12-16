@@ -17,6 +17,11 @@ I like programming and doing random thing<br>
     
 
 ------------
+## AI
+
+I’m working on a AI, not a LLM, an AI with a completely different architecture compared to LLM. more information later
+
+------------
 ## other
 
 cloudflare user
